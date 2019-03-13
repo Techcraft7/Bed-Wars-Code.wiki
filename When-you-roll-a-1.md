@@ -1,0 +1,1 @@
+Put ideas for certain actions when you roll a 1
